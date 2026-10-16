@@ -48,20 +48,19 @@
 
 ┌──┤ whoami ├─────────▰▰▰
 │
-│   I'm Tomas Beaujean, also known as mebibite, or MiB.
-│   I picked up this moniker more than 20 years ago, when I joined
-│   <a href="https://cultdeadcow.com" target="_blank">Cult of the Dead Cow</a>’s <a href="https://cultdeadcow.com/hacktivismo/" target="_blank">Hacktivismo</a> and <a href="https://cultdeadcow.com/nsf/" target="_blank">Ninja Strike Force</a>.
-│   There, I contributed to circumvention technology projects and
-│   helped human rights groups protect activists and journalists
+│   I'm Tomas Beaujean, also known as mebibite, or MiB. I picked up this moniker
+│   more than 20 years ago, when I joined <a href="https://cultdeadcow.com" target="_blank">Cult of the Dead Cow</a>’s <a href="https://cultdeadcow.com/hacktivismo/" target="_blank">Hacktivismo</a> and
+│   <a href="https://cultdeadcow.com/nsf/" target="_blank">Ninja Strike Force</a>. There, I contributed to circumvention technology
+│   projects and helped human rights groups protect activists and journalists
 │   working under oppressive regimes.
 │
-│   Today I work in application security, offensive security and
-│   security leadership. I care about fixing the root causes of
-│   security issues, not just finding them.
+│   Today I work in application security, offensive security and security
+│   leadership. I care about fixing the root causes of security issues, not just
+│   finding them.
 │
-│   Outside security, I produce electronic music, write books,
-│   explore art in many forms, think far too much about
-│   productivity, and build robots with my son.
+│   Outside security, I produce electronic music, write books, explore art in
+│   many forms, think far too much about productivity, and build robots with my
+│   son.
 │
 └───────────────────────────────▰▰▰
 
@@ -69,7 +68,7 @@
 ┌──┤ links ├─────────▰▰▰
 │
 ├─◈ Website:  <a href="https://mebibite.net">mebibite.net</a>
-├─◈ Codeberg:  <a href="https://codeberg.org/mebibite">codeberg.org/mebibite</a>
+├─◈ Codeberg: <a href="https://codeberg.org/mebibite">codeberg.org/mebibite</a>
 ├─◈ LinkedIn: <a href="https://linkedin.com/in/tomasbeaujean/">linkedin.com/in/tomasbeaujean/</a>
 │
 └───────────────────────────────▰▰▰

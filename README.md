@@ -48,27 +48,29 @@
 
 ┌──┤ whoami ├─────────▰▰▰
 │
-│   Tomas Beaujean, a.k.a. mebibite or MiB. My journey under this moniker began
-│   more than 20 years ago when I joined Cult of the Dead Cow’s Hacktivismo and
-│   Ninja Strike Force. During this period, I contributed to high-profile
-│   circumvention technology projects and supported social purpose and human
-│   rights groups in protecting activists and journalists operating under
-│   oppressive regimes.
+│   I'm Tomas Beaujean, also known as mebibite, or MiB.
+│   I picked up this moniker more than 20 years ago, when I joined
+│   <a href="https://cultdeadcow.com" target="_blank">Cult of the Dead Cow</a>’s <a href="https://cultdeadcow.com/hacktivismo/" target="_blank">Hacktivismo</a> and <a href="https://cultdeadcow.com/nsf/" target="_blank">Ninja Strike Force</a>.
+│   There, I contributed to circumvention technology projects and
+│   helped human rights groups protect activists and journalists
+│   working under oppressive regimes.
 │
-│   Today, my professional focus encompasses Application Security, Offensive
-|   Security, and security leadership.
+│   Today I work in application security, offensive security and
+│   security leadership. I care about fixing the root causes of
+│   security issues, not just finding them.
 │
-│   Beyond security, I am passionate about producing electronic music, writing
-│   books, exploring art in its many forms, productivity, and building robots
-│   with my son.
+│   Outside security, I produce electronic music, write books,
+│   explore art in many forms, think far too much about
+│   productivity, and build robots with my son.
 │
 └───────────────────────────────▰▰▰
 
 
 ┌──┤ links ├─────────▰▰▰
 │
-├─◈ Website:  <a href="https://mebibite.me">mebibite.me</a>
-├─◈ LinkedIn: <a href="https://www.linkedin.com/in/tomasbeaujean/">www.linkedin.com/in/tomasbeaujean/</a>
+├─◈ Website:  <a href="https://mebibite.net">mebibite.net</a>
+├─◈ Codeberg:  <a href="https://codeberg.org/mebibite">codeberg.org/mebibite</a>
+├─◈ LinkedIn: <a href="https://linkedin.com/in/tomasbeaujean/">linkedin.com/in/tomasbeaujean/</a>
 │
 └───────────────────────────────▰▰▰
 </pre>

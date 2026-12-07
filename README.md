@@ -54,10 +54,10 @@
 │   and helped human rights groups protect activists and journalists working
 │   under oppressive regimes.
 │
-│   Today I work in application and offensive security, and lead security teams.
-│   Outside security, I write books, produce electronic music, explore art in
-│   many forms, think far too much about productivity, and build robots with my
-│   son.
+│   These days I help engineers build systems that hold up against attackers,
+│   and I break in myself to show them why it matters. Outside security, I write
+│   books, produce electronic music, explore art in many forms, think far too
+│   much about productivity, and build robots with my son.
 │
 └───────────────────────────────▰▰▰
 
